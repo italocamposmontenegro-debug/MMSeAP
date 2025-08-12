@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MMSE·PRO — Flujo guiado</title>
+  <meta name="description" content="Herramienta guiada para profesionales: iniciar test, avanzar pregunta a pregunta, puntaje e interpretación inmediata."/>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml"/>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="assets/logo.svg" alt="MMSE Pro logo"/>
+      <div class="brand">
+        <h1>MMSE·PRO — Flujo guiado</h1>
+        <p>Inicia el test, responde ítem por ítem y obtén valoración inmediata • uso profesional</p>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <button id="btn-home">Inicio</button>
+      <button id="btn-review" title="Revisar y editar respuestas">Revisar</button>
+      <button id="btn-print" title="Imprimir o guardar en PDF">Imprimir/Guardar PDF</button>
+      <button id="btn-export" title="Exportar JSON local">Exportar JSON</button>
+      <span class="chip">Paciente: <input id="patient" type="text" placeholder="Nombre o código" style="margin-left:8px"></span>
+      <span class="chip">Atajos: <span class="kbd">1</span>=Correcto · <span class="kbd">0</span>=Incorrecto · <span class="kbd">→</span>/<span class="kbd">↵</span>=Siguiente · <span class="kbd">←</span>=Anterior</span>
+    </div>
+
+    <div id="view"></div>
+
+    <footer>© <span id="year"></span> MMSE·PRO — Recurso educativo para uso profesional. No reemplaza evaluación clínica completa.</footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
